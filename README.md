@@ -26,6 +26,9 @@ The dataset was cleaned to ensure accuracy and consistency. This involved removi
 Build Dashboard
 A dashboard was created in Excel to visualize key HR metrics and insights. The dashboard includes KPIs such as total employees, attrition, active employees, attrition rate, and average age. Additionally, various charts were included to visualize data, such as total employees by gender, education-wise attrition, attrition by job role, department-wise attrition, attrition by age group, and attrition by marital status. hr analytics dashboard1
 
+<img width="1558" height="776" alt="image" src="https://github.com/user-attachments/assets/72821690-5265-47ac-a41c-e196e765758c" />
+
+
 Tools, Software and Libraries
 Excel version 2021: Used for data analysis, cleaning, and visualization.
 Functions: Utilized various Excel functions for data manipulation and calculations.
